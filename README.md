@@ -114,8 +114,8 @@ The download's integrity is checked against the **sha256 published by PyPI** for
 that exact file. Note this is *not* independent provenance — the hash arrives over
 the same TLS channel as the file, so it catches corruption and a mirror that
 tampers with the file but not the metadata; it trusts PyPI's TLS and PyPI itself.
-If you want a stronger guarantee, download the bundle from this repo's
-[Releases](../../releases) and check it against the `.sha256` committed here.
+The bundle on this repo's [Releases](../../releases) page carries a `.sha256` too.
+It catches a damaged download, but it comes from the same place as the file.
 
 The two‑phase split crosses a privilege boundary, so the installer is careful
 about it: phase 1 (unprivileged) stages into a **private, mode‑700 directory it
